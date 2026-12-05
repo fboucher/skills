@@ -27,3 +27,6 @@ npx skills add fboucher/skills/grill-me
 - **write-a-skill** — Create new agent skills with proper structure, progressive disclosure, and bundled resources.
 
 
+
+
+- **suggest-improvements** — Ask a few questions, then review an app and its repo to suggest ranked features, UX fixes and refactoring.
